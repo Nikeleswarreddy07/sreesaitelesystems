@@ -827,8 +827,7 @@
     if (saved === "light" || saved === "dark") {
       applyTheme(saved);
     } else {
-      const prefersDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
-      applyTheme(prefersDark ? "dark" : "light");
+      applyTheme("light");
     }
   }
 

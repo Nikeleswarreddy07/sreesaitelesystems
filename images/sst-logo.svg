@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 110" role="img" aria-label="SST Sree Sai Tele Systems Logo">
+  <g transform="translate(90,55)">
+    <g transform="rotate(-24)">
+      <ellipse cx="0" cy="0" rx="80" ry="26" fill="none" stroke="#d62828" stroke-width="3.2"/>
+      <circle cx="56" cy="-18" r="5" fill="#d62828"/>
+      <circle cx="-56" cy="18" r="5" fill="#d62828"/>
+    </g>
+    <ellipse cx="0" cy="0" rx="48" ry="28" fill="#d62828"/>
+    <text x="0" y="9" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="28" font-weight="700" letter-spacing="1.5" fill="#ffffff">SST</text>
+  </g>
+</svg>

@@ -1307,6 +1307,10 @@ th {
   filter: brightness(1.12);
 }
 
+.mobile-only-btn {
+  display: none;
+}
+
 .hidden {
   display: none !important;
 }
@@ -1314,7 +1318,10 @@ th {
 @media (max-width: 900px) {
   .hero-grid, .footer-grid {
     grid-template-columns: 1fr;
-    gap: 22px;
+    gap: 20px;
+  }
+  .navbar {
+    position: static;
   }
   .nav-inner {
     flex-wrap: wrap;
@@ -1326,21 +1333,15 @@ th {
     order: 3;
     width: 100%;
     display: flex;
-    overflow-x: auto;
-    -webkit-overflow-scrolling: touch;
+    flex-wrap: wrap;
     gap: 6px;
     padding-top: 8px;
     border-top: 1px solid var(--border);
-    scrollbar-width: none;
-  }
-  .nav-links::-webkit-scrollbar {
-    display: none;
   }
   .nav-link {
     white-space: nowrap;
-    flex-shrink: 0;
-    padding: 7px 12px;
-    font-size: 0.84rem;
+    padding: 7px 11px;
+    font-size: 0.83rem;
   }
 }
 
@@ -1355,57 +1356,77 @@ th {
   .top-strip-inner {
     flex-direction: column;
     align-items: flex-start;
-    gap: 6px;
+    gap: 4px;
   }
   .top-strip-links {
-    gap: 5px 14px;
+    gap: 3px 12px;
+  }
+  #topAddress, .mode-pill {
+    display: none;
   }
   .brand {
-    gap: 9px;
+    gap: 10px;
     flex: 1 1 100%;
+    min-width: 0;
   }
   .brand-logo-img {
-    width: 48px;
-    height: 32px;
+    width: 46px;
+    height: 30px;
   }
   .brand-text h1 {
-    font-size: 0.98rem;
+    font-size: 0.96rem;
+    letter-spacing: 0.3px;
   }
   .brand-text span {
-    font-size: 0.7rem;
+    font-size: 0.69rem;
   }
   .nav-actions {
     width: 100%;
-    justify-content: space-between;
-    gap: 6px;
+    justify-content: flex-start;
+    flex-wrap: wrap;
+    gap: 7px;
+  }
+  .nav-actions #guestAuthButtons,
+  .nav-actions #loggedInUserBox {
+    margin-left: auto;
+    flex-wrap: wrap;
   }
   .icon-btn {
-    width: 36px;
-    height: 36px;
+    width: 38px;
+    height: 38px;
   }
   .hero {
-    padding: 26px 0 28px;
+    padding: 20px 0 24px;
+  }
+  .hero-eyebrow {
+    font-size: 0.7rem;
+    padding: 4px 10px;
+    margin-bottom: 10px;
   }
   .hero h2 {
-    font-size: 1.42rem;
+    font-size: 1.38rem;
+    line-height: 1.24;
   }
   .hero p {
-    font-size: 0.92rem;
+    font-size: 0.91rem;
     margin-bottom: 16px;
   }
   .hero-cta {
     display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 8px;
+    grid-template-columns: 1fr;
+    gap: 9px;
     margin-bottom: 18px;
-  }
-  .hero-cta > :last-child {
-    grid-column: 1 / -1;
   }
   .hero-cta .btn {
     width: 100%;
-    padding: 10px 10px;
-    font-size: 0.84rem;
+    min-height: 42px;
+    font-size: 0.88rem;
+  }
+  .mobile-only-btn {
+    display: inline-flex;
+  }
+  .floating-whatsapp {
+    display: none;
   }
   .hero-stats {
     grid-template-columns: 1fr;
@@ -1415,10 +1436,14 @@ th {
     padding: 15px;
   }
   .section {
-    padding: 30px 0;
+    padding: 28px 0;
+  }
+  .section-header {
+    margin-bottom: 16px;
+    padding-bottom: 10px;
   }
   .section-header h2 {
-    font-size: 1.26rem;
+    font-size: 1.24rem;
   }
   .catalog-toolbar {
     flex-direction: column;
@@ -1427,29 +1452,29 @@ th {
     margin-bottom: 18px;
   }
   .filter-tabs {
-    flex-wrap: nowrap;
-    overflow-x: auto;
-    -webkit-overflow-scrolling: touch;
-    padding-bottom: 4px;
-    scrollbar-width: none;
-  }
-  .filter-tabs::-webkit-scrollbar {
-    display: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
   }
   .filter-tab {
     white-space: nowrap;
-    flex-shrink: 0;
-    padding: 7px 12px;
-    font-size: 0.81rem;
+    padding: 7px 11px;
+    font-size: 0.79rem;
   }
   .search-box {
     min-width: 0;
     width: 100%;
     flex: 1 1 auto;
   }
+  .form-control, .search-box input {
+    font-size: 16px;
+  }
   .product-grid {
     grid-template-columns: 1fr;
     gap: 16px;
+  }
+  .product-actions .btn {
+    min-height: 40px;
   }
   .packages-grid, .features-grid, .kpi-grid, .form-row {
     grid-template-columns: 1fr;
@@ -1474,18 +1499,12 @@ th {
     max-width: none !important;
   }
   .footer {
-    padding: 28px 0 76px;
-  }
-  .floating-whatsapp {
-    bottom: 12px;
-    left: 12px;
-    padding: 8px 13px;
-    font-size: 0.79rem;
+    padding: 26px 0 24px;
   }
   .toast-stack {
     left: 12px;
     right: 12px;
-    bottom: 58px;
+    bottom: 14px;
     max-width: none;
   }
 }

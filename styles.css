@@ -164,19 +164,19 @@ button, input, select, textarea {
   align-items: center;
   justify-content: space-between;
   gap: 16px;
-  min-height: 76px;
+  min-height: 84px;
 }
 
 .brand {
   display: flex;
   align-items: center;
-  gap: 12px;
+  gap: 14px;
   cursor: pointer;
 }
 
 .brand-logo-img {
-  width: 62px;
-  height: 40px;
+  width: 92px;
+  height: 58px;
   object-fit: contain;
   flex-shrink: 0;
 }
@@ -369,6 +369,16 @@ button, input, select, textarea {
   grid-template-columns: 1.25fr 0.95fr;
   gap: 32px;
   align-items: center;
+}
+
+.hero-grid.hero-single {
+  grid-template-columns: 1fr;
+  max-width: 900px;
+}
+
+.process-steps-grid {
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 18px;
 }
 
 .hero-eyebrow {
@@ -1370,8 +1380,8 @@ th {
     min-width: 0;
   }
   .brand-logo-img {
-    width: 46px;
-    height: 30px;
+    width: 68px;
+    height: 44px;
   }
   .brand-text h1 {
     font-size: 0.96rem;

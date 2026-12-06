@@ -5,7 +5,7 @@
     theme: "sst_theme",
     token: "sst_auth_token",
     cart: "sst_quote_cart",
-    localDb: "sst_local_db_v2",
+    localDb: "sst_local_db_v3",
     localSession: "sst_local_session_v1"
   };
 
@@ -189,6 +189,26 @@
       image: "images/real-prama-nvr.jpg",
       description: "High-throughput Prama Network Video Recorders supporting multi-megapixel IP camera feeds.",
       specs: ["4K HDMI Output & PoE Ports", "Multi-Channel Sync Playback", "Mobile & Desktop VMS Ready"]
+    },
+    {
+      id: "essl-orcus-wifi-biometric",
+      name: "eSSL Orcus WiFi Biometric, Proximity & Face Device",
+      brand: "eSSL",
+      category: "biometric",
+      categoryLabel: "Biometric",
+      image: "images/real-essl-orcus.jpg",
+      description: "Compact Wi-Fi biometric terminal supporting face recognition, fingerprint, and proximity card attendance.",
+      specs: ["Face, Fingerprint & Proximity Card", "Built-in Wi-Fi, TCP/IP & USB", "Time Attendance & Door Access"]
+    },
+    {
+      id: "kanwee-k20-walkie-talkie",
+      name: "Kanwee K20 Walkie Talkie (License Free Two-Way Radio)",
+      brand: "Kanwee",
+      category: "telecom",
+      categoryLabel: "Telecom & Radio",
+      image: "images/real-kanwee-k20.jpg",
+      description: "Thin, compact license-free PMR446MHz professional transceiver with 4500mAh lithium battery pack.",
+      specs: ["License Free PMR446MHz (WPC Approved)", "4500mAh Long-Life Lithium Battery", "Long-Range Two-Way Voice Clarity"]
     }
   ];
 
@@ -1359,8 +1379,19 @@
     const dateStr = new Date(q.createdAt).toLocaleDateString("en-IN", { day: "2-digit", month: "short", year: "numeric" });
     $("printSheetBody").innerHTML = `
       <div class="print-sheet">
-        <div class="print-sheet-header">
-          <img src="images/sst-letterhead.png" alt="Sree Sai Tele Systems Letterhead" />
+        <div class="print-sheet-header" style="display:flex; justify-content:space-between; align-items:center; border-bottom:2px solid #1b365d; padding-bottom:12px; margin-bottom:14px; gap:14px; flex-wrap:wrap;">
+          <div style="display:flex; align-items:center; gap:12px;">
+            <img src="images/sst-logo.svg" alt="SST Logo" style="width:76px; height:48px; margin:0;" />
+            <div>
+              <div style="font-family:Georgia, serif; font-size:1.25rem; font-weight:700; color:#1b365d;">SREE SAI TELE SYSTEMS</div>
+              <div style="font-size:0.8rem; color:#435368;">Dealers: EPABX, CCTV, KTS, FCT, Walkie Talkie &amp; Biometrics</div>
+              <div style="font-size:0.78rem; color:#435368;">${escapeHtml(state.settings.companyAddress)}</div>
+            </div>
+          </div>
+          <div style="text-align:right; font-size:0.82rem; color:#142132;">
+            <div><strong>Mobile:</strong> ${escapeHtml(state.settings.adminPhone)}</div>
+            <div><strong>Email:</strong> ${escapeHtml(state.settings.adminEmail)}</div>
+          </div>
         </div>
         <div style="display:flex; justify-content:space-between; font-size:0.88rem; margin-bottom:14px;">
           <div><strong>Ref. No:</strong> ${escapeHtml(q.id)}</div>

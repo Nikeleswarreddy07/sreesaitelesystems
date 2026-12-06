@@ -155,6 +155,26 @@ function Get-DefaultProducts {
             image = "images/real-prama-nvr.jpg"
             description = "High-throughput Prama Network Video Recorders supporting multi-megapixel IP camera feeds."
             specs = @("4K HDMI Output & PoE Ports", "Multi-Channel Sync Playback", "Mobile & Desktop VMS Ready")
+        },
+        @{
+            id = "essl-orcus-wifi-biometric"
+            name = "eSSL Orcus WiFi Biometric, Proximity & Face Device"
+            brand = "eSSL"
+            category = "biometric"
+            categoryLabel = "Biometric"
+            image = "images/real-essl-orcus.jpg"
+            description = "Compact Wi-Fi biometric terminal supporting face recognition, fingerprint, and proximity card attendance."
+            specs = @("Face, Fingerprint & Proximity Card", "Built-in Wi-Fi, TCP/IP & USB", "Time Attendance & Door Access")
+        },
+        @{
+            id = "kanwee-k20-walkie-talkie"
+            name = "Kanwee K20 Walkie Talkie (License Free Two-Way Radio)"
+            brand = "Kanwee"
+            category = "telecom"
+            categoryLabel = "Telecom & Radio"
+            image = "images/real-kanwee-k20.jpg"
+            description = "Thin, compact license-free PMR446MHz professional transceiver with 4500mAh lithium battery pack."
+            specs = @("License Free PMR446MHz (WPC Approved)", "4500mAh Long-Life Lithium Battery", "Long-Range Two-Way Voice Clarity")
         }
     )
 }

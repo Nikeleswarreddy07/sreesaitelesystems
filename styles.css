@@ -160,14 +160,17 @@ button, input, select, textarea {
 }
 
 .nav-inner {
-  display: flex;
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
   align-items: center;
-  justify-content: space-between;
-  gap: 16px;
-  min-height: 84px;
+  gap: 10px 16px;
+  padding: 12px 0 8px;
 }
 
 .brand {
+  grid-column: 2;
+  grid-row: 1;
+  justify-self: center;
   display: flex;
   align-items: center;
   gap: 14px;
@@ -183,7 +186,7 @@ button, input, select, textarea {
 
 .brand-text h1 {
   font-family: Georgia, "Times New Roman", serif;
-  font-size: 1.12rem;
+  font-size: 1.18rem;
   font-weight: 700;
   letter-spacing: 0.5px;
   color: var(--text);
@@ -192,7 +195,7 @@ button, input, select, textarea {
 }
 
 .brand-text span {
-  font-size: 0.75rem;
+  font-size: 0.76rem;
   font-weight: 600;
   color: var(--text-muted);
   display: block;
@@ -200,13 +203,19 @@ button, input, select, textarea {
 }
 
 .nav-links {
+  grid-column: 1 / -1;
+  grid-row: 2;
   display: flex;
   align-items: center;
-  gap: 4px;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 6px;
+  padding-top: 8px;
+  border-top: 1px solid var(--border);
 }
 
 .nav-link {
-  padding: 8px 13px;
+  padding: 7px 14px;
   border-radius: var(--radius-sm);
   font-size: 0.88rem;
   font-weight: 600;
@@ -223,6 +232,9 @@ button, input, select, textarea {
 }
 
 .nav-actions {
+  grid-column: 3;
+  grid-row: 1;
+  justify-self: end;
   display: flex;
   align-items: center;
   gap: 8px;
@@ -1325,6 +1337,26 @@ th {
   display: none !important;
 }
 
+@media (max-width: 1050px) {
+  .nav-inner {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 10px 0 8px;
+    gap: 10px;
+  }
+  .brand {
+    justify-content: center;
+  }
+  .nav-actions {
+    justify-content: center;
+  }
+  .nav-links {
+    width: 100%;
+    justify-content: center;
+  }
+}
+
 @media (max-width: 900px) {
   .hero-grid, .footer-grid {
     grid-template-columns: 1fr;
@@ -1332,21 +1364,6 @@ th {
   }
   .navbar {
     position: static;
-  }
-  .nav-inner {
-    flex-wrap: wrap;
-    padding: 10px 0 8px;
-    min-height: auto;
-    gap: 10px;
-  }
-  .nav-links {
-    order: 3;
-    width: 100%;
-    display: flex;
-    flex-wrap: wrap;
-    gap: 6px;
-    padding-top: 8px;
-    border-top: 1px solid var(--border);
   }
   .nav-link {
     white-space: nowrap;
@@ -1376,7 +1393,8 @@ th {
   }
   .brand {
     gap: 10px;
-    flex: 1 1 100%;
+    width: 100%;
+    justify-content: center;
     min-width: 0;
   }
   .brand-logo-img {
@@ -1392,14 +1410,15 @@ th {
   }
   .nav-actions {
     width: 100%;
-    justify-content: flex-start;
+    justify-content: center;
     flex-wrap: wrap;
     gap: 7px;
   }
   .nav-actions #guestAuthButtons,
   .nav-actions #loggedInUserBox {
-    margin-left: auto;
+    margin-left: 0;
     flex-wrap: wrap;
+    justify-content: center;
   }
   .icon-btn {
     width: 38px;

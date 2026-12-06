@@ -167,14 +167,14 @@ function Get-DefaultProducts {
             specs = @("Face, Fingerprint & Proximity Card", "Built-in Wi-Fi, TCP/IP & USB", "Time Attendance & Door Access")
         },
         @{
-            id = "kanwee-k20-walkie-talkie"
-            name = "Kanwee K20 Walkie Talkie (License Free Two-Way Radio)"
-            brand = "Kanwee"
+            id = "walkie-talkie-licence-free"
+            name = "Walkie Talkie (Licence Free)"
+            brand = "PMR446"
             category = "telecom"
             categoryLabel = "Telecom & Radio"
-            image = "images/real-kanwee-k20.jpg"
-            description = "Thin, compact license-free PMR446MHz professional transceiver with 4500mAh lithium battery pack."
-            specs = @("License Free PMR446MHz (WPC Approved)", "4500mAh Long-Life Lithium Battery", "Long-Range Two-Way Voice Clarity")
+            image = "images/real-walkie-talkie.webp"
+            description = "Compact WPC-approved licence-free two-way radio walkie talkie for security, apartments, and commercial sites."
+            specs = @("Licence Free PMR446 Band (No Fee)", "Clear Long-Range Two-Way Voice", "Compact & Durable Field Design")
         }
     )
 }
